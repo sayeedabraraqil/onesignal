@@ -1,0 +1,45 @@
+{
+  "name": "Red Signal Bangladesh",
+  "short_name": "Red Signal",
+  "description": "বাংলাদেশের জরুরি সেবা — পুলিশ, ফায়ার, অ্যাম্বুলেন্স, হাসপাতাল ও ব্লাড ব্যাংক এক ক্লিকে।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#e11d48",
+  "categories": ["medical", "utilities", "navigation"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "৯৯৯ কল করুন",
+      "short_name": "৯৯৯",
+      "url": "/?action=call999"
+    },
+    {
+      "name": "নিকটস্থ সেবা",
+      "short_name": "নিকটস্থ",
+      "url": "/nearby"
+    },
+    {
+      "name": "ডিরেক্টরি",
+      "short_name": "ডিরেক্টরি",
+      "url": "/directory"
+    }
+  ]
+}

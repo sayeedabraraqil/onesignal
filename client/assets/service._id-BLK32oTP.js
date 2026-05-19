@@ -1,0 +1,1 @@
+import{B as n,v as t,z as o,e as s}from"./index-PiontSf0.js";function r(){const e=n();return t.jsxs("div",{className:"mx-auto max-w-md px-4 py-24 text-center",children:[t.jsx("h1",{className:"text-2xl font-bold",children:o("serviceNotFound",e)}),t.jsx(s,{to:"/directory",className:"mt-4 inline-block text-trust",children:o("backToDirectory",e)})]})}export{r as notFoundComponent};
